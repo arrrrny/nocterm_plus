@@ -1,0 +1,30 @@
+name: nocterm_plus
+description: A Flutter-like framework for building rich terminal user interfaces — the zuraffa fleet's fork of nocterm 0.9.0, tracking equatable 3.
+version: 0.9.0+zuraffa.1
+repository: https://github.com/arrrrny/nocterm_plus
+topics:
+  - tui
+  - terminal
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  ansi_escape_codes: ^2.0.3
+  characters: ^1.3.0
+  crypto: ^3.0.3
+  ffi: ^2.1.4
+  hotreloader: ^4.2.0
+  image: ^4.5.4
+  markdown: ^7.2.0
+  path: ^1.9.0
+  matcher: ^0.12.17
+  convert: ^3.0.0
+  meta: ^1.3.0
+  quiver: ^3.0.0
+  equatable: ^3.0.0
+  zmodem: ^0.0.6
+
+dev_dependencies:
+  test: ^1.25.6
+  lints: ^5.0.0
